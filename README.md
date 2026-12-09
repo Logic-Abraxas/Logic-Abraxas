@@ -25,9 +25,35 @@ My research centers on **Embodied Intelligence (具身智能)** — bridging **f
 
 ---
 
-## 🏢 Internship Experience & Real-Robot Highlights / 实习经历与真机实拍
+## 🏢 Internship Experience / 实习经历
 
-### 1. Tashan Tech (他山科技) — Embodied AI & Tactile Manipulation Algorithm Intern *(Current)*
+### 1. JD.com Headquarters · JD Explore Academy (京东集团总部 · 探索研究院) — Embodied AI & Real-Robot RL Intern
+
+Focused on **Real-World Reinforcement Learning (`RealRL / RECAP`)** and **Vision-Language-Action ($\pi_{0.5}$ / OpenPI PyTorch)** systems on the **AgiBot G1 (智元 G1)** dual-arm humanoid robot:
+
+* **Dual-Channel Real-Robot RL Infrastructure**: Contributed to the **RLinf**-based Server/Client architecture for real-world rollout execution, asynchronous multi-camera (head + dual wrist) frame logging, and **LeRobot v2.1** dataset curation & verification pipelines.
+* **OpenPI PyTorch ($\pi_{0.5}$) & Offline RL (`RECAP`)**: Worked on relative end-effector (`EEF`) action-chunking protocols, multi-version checkpoint inference management, and offline RL components (Value estimation, advantage weighting, and classifier-free guidance training) for complex bimanual kitchen manipulation tasks such as croissant baking.
+
+<table>
+  <tr>
+    <td align="center" width="44%">
+      <img src="./assets/jd_g1_manipulation.jpg" alt="AgiBot G1 Dual-Arm Manipulation" width="100%" /><br />
+      <sub><b>AgiBot G1 Platform</b>: Bimanual kitchen manipulation (head RGB-D view)</sub>
+    </td>
+    <td align="center" width="28%">
+      <img src="./assets/jd_g1_wrist_camera.jpg" alt="AgiBot G1 Wrist Gripper and Camera" width="100%" /><br />
+      <sub><b>Wrist Sensing</b>: OmniPicker gripper & wrist RGB-D setup</sub>
+    </td>
+    <td align="center" width="28%">
+      <img src="./assets/jd_g1_head_camera.jpg" alt="AgiBot G1 Head Camera" width="100%" /><br />
+      <sub><b>Head Perception</b>: Multi-camera humanoid vision head</sub>
+    </td>
+  </tr>
+</table>
+
+---
+
+### 2. Tashan Tech (他山科技) — Embodied AI & Tactile Manipulation Algorithm Intern *(Current)*
 
 Working at the intersection of **foundation models, tactile perception, multi-model 3D planning, and visuo-tactile VLA** on a real **UR7e + DH-Robotics PGIA-140-80-W + Dual RealSense D435i + Dual Fingertip Tactile** robotic platform:
 
@@ -43,7 +69,7 @@ Working at the intersection of **foundation models, tactile perception, multi-mo
     </td>
     <td align="center" width="33%">
       <img src="./assets/tashan_peg_in_hole.jpg" alt="Peg-in-hole Tactile Manipulation" width="100%" /><br />
-      <sub><b>Contact-Rich Insertion</b>: Real-robot peg-in-hole tactile evaluation</sub>
+      <sub><b>Contact-Rich Insertion</b>: Peg-in-hole tactile evaluation</sub>
     </td>
     <td align="center" width="33%">
       <img src="./assets/tashan_takeaway_lift.jpg" alt="Crowded Rack Takeaway Retrieval" width="100%" /><br />
@@ -53,40 +79,14 @@ Working at the intersection of **foundation models, tactile perception, multi-mo
 </table>
 
 <p align="center">
-  <img src="./assets/tashan_multimodel_pipeline.png" alt="SAM 3 + GraspGen + cuRobo Multi-Model Real-Robot Grasp Pipeline" width="98%" /><br />
-  <sub><b>LLM + Multi-Model TAMP Real-Robot Pipeline</b>: SAM 3 semantic segmentation → GraspGen 6D grasp synthesis → cuRobo collision-free trajectory planning → closed-loop slip recovery & lifting</sub>
+  <img src="./assets/tashan_multimodel_pipeline.png" alt="SAM 3 + GraspGen + cuRobo Multi-Model Grasp Pipeline" width="98%" /><br />
+  <sub><b>LLM + Multi-Model TAMP Pipeline</b>: SAM 3 semantic segmentation → GraspGen 6D grasp synthesis → cuRobo collision-free trajectory planning → closed-loop slip recovery & lifting</sub>
 </p>
 
 <p align="center">
   <img src="./assets/tashan_collision_spheres.png" alt="UR7e + PGIA 245-Sphere Collision Model" width="92%" /><br />
-  <sub><b>Real-Robot Collision Modeling</b>: 245-sphere cuRobo kinematic & end-effector model (UR7e + PGIA + D435i + dual tactile fingers)</sub>
+  <sub><b>Collision Modeling</b>: 245-sphere cuRobo kinematic & end-effector model (UR7e + PGIA + D435i + dual tactile fingers)</sub>
 </p>
-
----
-
-### 2. JD.com Headquarters · JD Explore Academy (京东集团总部 · 探索研究院) — Embodied AI & Real-Robot RL Intern
-
-Focused on **Real-World Reinforcement Learning (`RealRL / RECAP`)** and **Vision-Language-Action ($\pi_{0.5}$ / OpenPI PyTorch)** systems on the **AgiBot G1 (智元 G1)** dual-arm humanoid robot:
-
-* **Dual-Channel Real-Robot RL Infrastructure**: Contributed to the **RLinf**-based Server/Client architecture for real-world rollout execution, asynchronous multi-camera (head + dual wrist) frame logging, and **LeRobot v2.1** dataset curation & verification pipelines.
-* **OpenPI PyTorch ($\pi_{0.5}$) & Offline RL (`RECAP`)**: Worked on relative end-effector (`EEF`) action-chunking protocols, multi-version checkpoint inference management, and offline RL components (Value estimation, advantage weighting, and classifier-free guidance training) for complex bimanual kitchen manipulation tasks such as croissant baking.
-
-<table>
-  <tr>
-    <td align="center" width="44%">
-      <img src="./assets/jd_g1_manipulation.jpg" alt="AgiBot G1 Dual-Arm Manipulation" width="100%" /><br />
-      <sub><b>AgiBot G1 Real-Robot Task</b>: Bimanual kitchen manipulation (head RGB-D view)</sub>
-    </td>
-    <td align="center" width="28%">
-      <img src="./assets/jd_g1_wrist_camera.jpg" alt="AgiBot G1 Wrist Gripper and Camera" width="100%" /><br />
-      <sub><b>Wrist Sensing</b>: OmniPicker gripper & wrist RGB-D setup</sub>
-    </td>
-    <td align="center" width="28%">
-      <img src="./assets/jd_g1_head_camera.jpg" alt="AgiBot G1 Head Camera" width="100%" /><br />
-      <sub><b>Head Perception</b>: Multi-camera humanoid vision head</sub>
-    </td>
-  </tr>
-</table>
 
 ---
 
