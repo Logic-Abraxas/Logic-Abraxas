@@ -8,7 +8,7 @@
 [![GitHub](https://img.shields.io/badge/GitHub-Logic--Abraxas-181717?style=flat-square&logo=github)](https://github.com/Logic-Abraxas)
 [![Beihang](https://img.shields.io/badge/Beihang_University-Institute_of_Unmanned_Systems-005BAC?style=flat-square)](https://www.buaa.edu.cn/)
 [![Research](https://img.shields.io/badge/Focus-VLA_%7C_World_Models_%7C_Real--World_RL-2EA043?style=flat-square)](#research-directions)
-[![Email](https://img.shields.io/badge/Email-1971396793%40qq.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:1971396793@qq.com)
+[![Email](https://img.shields.io/badge/Email-buaalogic713%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:buaalogic713@gmail.com)
 
 </div>
 
@@ -16,7 +16,7 @@
 
 ## 👋 About Me / 个人简介
 
-I am a Master's student at the **Institute of Unmanned Systems, Beihang University (北京航空航天大学无人系统研究院)**, having received my B.Eng. in Network Engineering from **Nanjing University of Posts and Telecommunications** (GPA **4.09**, Top **2%**) and completed the **Artificial Intelligence Visiting Program** at **Nanyang Technological University (NTU)** with an *Excellent* distinction.
+I am a Master's student in Unmanned Systems Science & Technology at the **Institute of Unmanned Systems, Beihang University (北京航空航天大学无人系统研究院)**.
 
 My research centers on **Embodied Intelligence (具身智能)** — focusing on **Vision-Language-Action (VLA) architectures, world models & visual foresight, large-scale model training, visuo-tactile predictive representations, and real-world reinforcement learning** so robots can reliably handle contact-rich, deformable, and long-horizon manipulation in unstructured environments.
 
@@ -106,19 +106,15 @@ Leading research and model development on **LLM + CoT-VLA + Visuo-Tactile Fusion
 ## 🛠️ Selected Open-Source & Engineering Projects
 
 * **[`claude-wsl-guard`](https://github.com/Logic-Abraxas/claude-wsl-guard)** — A fail-closed security guard, cgroup/netns/Bubblewrap/Seccomp sandbox, local DoH resolver, IPv4-only / UDP / WebRTC leak blocker, system & browser region synchronizer, and **12-point real-time compliance gate** for Claude Code CLI on WSL2 Ubuntu.
-* **Autonomous Driving Multimodal Fusion & VLN** — Prior undergraduate & early postgraduate work on LiDAR/Radar-Camera 3D object detection (improving SOTA baseline accuracy by **+5%**) and Vision-Language Navigation across UAV/UGV unmanned platforms.
+* **Autonomous Driving Multimodal Fusion & VLN** — Prior research on LiDAR/Radar-Camera 3D object detection (improving SOTA baseline accuracy by **+5%**) and Vision-Language Navigation across UAV/UGV unmanned platforms.
 
 ---
 
 ## 🎓 Education & Honors
 
-| Period / Institution | Program & Highlights |
-| --- | --- |
-| **Beihang University (北京航空航天大学)** | M.S. in Unmanned Systems Science & Technology, Institute of Unmanned Systems |
-| **Nanyang Technological University (NTU)** | Visiting Program in Artificial Intelligence — *Excellent Distinction* |
-| **Nanjing University of Posts and Telecommunications** | B.Eng. in Network Engineering (2022–2026) — **GPA 4.09 / Top 2%** |
+* **Beihang University (北京航空航天大学)** — M.S. in Unmanned Systems Science & Technology, Institute of Unmanned Systems
 
-* **18th "Challenge Cup" National College Students Competition** — National First Prize & Jiangsu Province Special Prize *(Autonomous Driving)*
+* **18th "Challenge Cup" National College Students Competition** — National First Prize *(Autonomous Driving)*
 * **MCM / ICM Mathematical Modeling Competition** — International First Prize *(Machine Learning)*
 * **National Cluster Intelligence Technology Challenge (UAV Swarm Delivery)** — National Excellence Award
 
@@ -136,7 +132,7 @@ Systems & Languages : Python · C / C++ · Bash · Linux / WSL2 · Multi-GPU Dis
 
 ## 📫 Contact
 
-* **Email**: `1971396793@qq.com`
+* **Email**: `buaalogic713@gmail.com`
 * **GitHub**: [github.com/Logic-Abraxas](https://github.com/Logic-Abraxas)
 
 *Always happy to connect and collaborate on **VLA, Visuo-Tactile Manipulation, Real-World RL, and Embodied Foundation Models**!*
