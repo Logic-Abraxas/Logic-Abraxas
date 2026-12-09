@@ -3,11 +3,11 @@
 # Hi, I'm Jiheng Xu (徐基恒) · `Logic-Abraxas` 👋
 
 **M.S. Student in Unmanned Systems Science & Technology @ Beihang University**  
-*Embodied Intelligence · Vision-Language-Action (VLA) · Visuo-Tactile Manipulation · Real-World RL*
+*Embodied Intelligence · Vision-Language-Action (VLA) · World Models · Model Training · Real-World RL*
 
 [![GitHub](https://img.shields.io/badge/GitHub-Logic--Abraxas-181717?style=flat-square&logo=github)](https://github.com/Logic-Abraxas)
 [![Beihang](https://img.shields.io/badge/Beihang_University-Institute_of_Unmanned_Systems-005BAC?style=flat-square)](https://www.buaa.edu.cn/)
-[![Research](https://img.shields.io/badge/Focus-VLA_%7C_Visuo--Tactile_%7C_Real--World_RL-2EA043?style=flat-square)](#research-directions)
+[![Research](https://img.shields.io/badge/Focus-VLA_%7C_World_Models_%7C_Real--World_RL-2EA043?style=flat-square)](#research-directions)
 [![Email](https://img.shields.io/badge/Email-1971396793%40qq.com-EA4335?style=flat-square&logo=gmail&logoColor=white)](mailto:1971396793@qq.com)
 
 </div>
@@ -18,10 +18,10 @@
 
 I am a Master's student at the **Institute of Unmanned Systems, Beihang University (北京航空航天大学无人系统研究院)**, having received my B.Eng. in Network Engineering from **Nanjing University of Posts and Telecommunications** (GPA **4.09**, Top **2%**) and completed the **Artificial Intelligence Visiting Program** at **Nanyang Technological University (NTU)** with an *Excellent* distinction.
 
-My research centers on **Embodied Intelligence (具身智能)** — bridging **foundation model reasoning, 3D geometry & visuo-tactile perception, Vision-Language-Action (VLA) policies, and real-world reinforcement learning** so robots can reliably handle contact-rich, deformable, and long-horizon manipulation in unstructured environments.
+My research centers on **Embodied Intelligence (具身智能)** — focusing on **Vision-Language-Action (VLA) architectures, world models & visual foresight, large-scale model training, visuo-tactile predictive representations, and real-world reinforcement learning** so robots can reliably handle contact-rich, deformable, and long-horizon manipulation in unstructured environments.
 
-* **Research Focus**: Vision-Language-Action (VLA) · LLM-Guided Manipulation & Harness Orchestration · Visuo-Tactile Sensing & Predictive Coding · Real-World RL (`RECAP` / `RLinf`) · Multi-Model TAMP
-* **Real-Robot Experience**: Hands-on full-stack deployment across **AgiBot G1 (智元 G1 双臂人形)** and **UR7e + PGIA-140-80-W + Dual Fingertip Tactile Sensors (他山指尖触觉平台)**
+* **Research Focus**: Vision-Language-Action (VLA) · World Models & Visual Foresight · Model Training & Post-Training · Visuo-Tactile Predictive Coding · Real-World RL (`RECAP` / `RLinf`)
+* **Platforms**: Full-stack deployment across **AgiBot G1 (智元 G1 双臂人形)** and **UR7e + PGIA-140-80-W + Dual Fingertip Tactile Sensors (他山指尖触觉平台)**
 
 ---
 
@@ -53,13 +53,12 @@ Focused on **Real-World Reinforcement Learning (`RealRL / RECAP`)** and **Vision
 
 ---
 
-### 2. Tashan Tech (他山科技) — Embodied AI & Tactile Manipulation Algorithm Intern *(Current)*
+### 2. Tashan Tech (他山科技) — Embodied AI & Visuo-Tactile VLA Algorithm Intern *(Current)*
 
-Working at the intersection of **foundation models, tactile perception, multi-model 3D planning, and visuo-tactile VLA** on a real **UR7e + DH-Robotics PGIA-140-80-W + Dual RealSense D435i + Dual Fingertip Tactile** robotic platform:
+Working at the intersection of **foundation models, tactile perception, Vision-Language-Action (VLA), and world-model / predictive coding** on a **UR7e + DH-Robotics PGIA-140-80-W + Dual RealSense D435i + Dual Fingertip Tactile** robotic platform:
 
-* **LLM-Direct Low-Level Manipulation & Tactile Ablation**: Built reproducible real-robot benchmarks where a foundation model directly closes the loop with robot motion, dual-view vision, and fingertip tactile feedback. Completed a 25-trial 2×2 (*Demonstration × Tactile*) peg-in-hole ablation confirming that tactile sensing boosts completion to **100%** (15/15) and combining demonstration with tactile feedback raises first-attempt insertion to **80%** while cutting retries by **85%**; further evaluated zero-shot deformable **takeaway-bag retrieval** on crowded racks (including label-only matching).
-* **LLM + Small-Model Collaborative TAMP (`SAM 3 + GraspGen + cuRobo`)**: Architected a warm-preloaded, low-VRAM (8 GiB GPU) multi-model perception & planning pipeline combining part-level segmentation (**SAM 3**), 6-DoF grasp synthesis (**GraspGen**), and GPU motion planning (**cuRobo**) with a custom **245-sphere** UR7e + PGIA collision model, live RGB-D voxel obstacle avoidance, and smooth multi-waypoint execution with tactile collision stop.
-* **LLM-Integrated Visuo-Tactile VLA (`PriorSteer-Tac`)**: Advancing from LLM-direct / TAMP pipelines toward coupling high-level LLM reasoning & Harness control with contact-rich visuo-tactile VLA and real-world RL post-training (see [Research Direction 3](#3-priorsteer-tac-llm-guided-visuo-tactile-vla--real-robot-rl)).
+* **Foundation-Model Low-Level Control & Tactile Ablation**: Explored foundation-model-driven direct robot control and model-collaborative manipulation with dual-view vision and fingertip tactile feedback. Completed a 25-trial 2×2 (*Demonstration × Tactile*) peg-in-hole ablation showing that tactile sensing drives **100%** completion (15/15) and combining demonstration with tactile feedback raises first-attempt insertion to **80%** while cutting retries by **85%**; further evaluated zero-shot deformable **takeaway-bag retrieval** on crowded racks.
+* **LLM-Integrated Visuo-Tactile VLA (`PriorSteer-Tac`)**: Focusing on coupling foundation-model visual-language reasoning (`Visual-CoT` & Harness orchestration) with contact-rich visuo-tactile VLA, predictive tactile-visual world modeling (`VT-Surprise`), and real-world RL post-training (`Contract-RECAP`) built on **RLinf OpenPI $\pi_{0.5}$** (see [Research Direction 3](#3-priorsteer-tac-llm-guided-visuo-tactile-vla--real-robot-rl)).
 
 <table>
   <tr>
@@ -77,16 +76,6 @@ Working at the intersection of **foundation models, tactile perception, multi-mo
     </td>
   </tr>
 </table>
-
-<p align="center">
-  <img src="./assets/tashan_multimodel_pipeline.png" alt="SAM 3 + GraspGen + cuRobo Multi-Model Grasp Pipeline" width="98%" /><br />
-  <sub><b>LLM + Multi-Model TAMP Pipeline</b>: SAM 3 semantic segmentation → GraspGen 6D grasp synthesis → cuRobo collision-free trajectory planning → closed-loop slip recovery & lifting</sub>
-</p>
-
-<p align="center">
-  <img src="./assets/tashan_collision_spheres.png" alt="UR7e + PGIA 245-Sphere Collision Model" width="92%" /><br />
-  <sub><b>Collision Modeling</b>: 245-sphere cuRobo kinematic & end-effector model (UR7e + PGIA + D435i + dual tactile fingers)</sub>
-</p>
 
 ---
 
@@ -138,8 +127,8 @@ Working at the intersection of **foundation models, tactile perception, multi-mo
 ## 💻 Tech Stack
 
 ```text
-Frameworks & Models : PyTorch · OpenPI (π0.5) · RLinf · LeRobot · SAM 3 · GraspGen · VGGT
-Robotics & Sim      : cuRobo · MuJoCo · LIBERO · ManiSkill3 · UR RTDE · RealSense RGB-D · Tactile Sensing
+Frameworks & Models : PyTorch · OpenPI (π0.5) · RLinf · LeRobot · VGGT · Flow Matching · World Models
+Robotics & Sim      : MuJoCo · LIBERO · ManiSkill3 · UR RTDE · RealSense RGB-D · Tactile Sensing
 Systems & Languages : Python · C / C++ · Bash · Linux / WSL2 · Multi-GPU Distributed Training · Docker / Bubblewrap
 ```
 
