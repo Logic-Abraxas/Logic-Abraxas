@@ -3,7 +3,7 @@
 # Hi, I'm Jiheng Xu (徐基恒) · `Logic-Abraxas` 👋
 
 **M.S. Student in Unmanned Systems Science & Technology @ Beihang University**  
-*Embodied Intelligence · Vision-Language-Action (VLA) · World Models · Model Training · Real-World RL*
+*Embodied Intelligence · LLM + CoT-VLA · Visuo-Tactile Fusion VLA · World Models · Real-World RL*
 
 [![GitHub](https://img.shields.io/badge/GitHub-Logic--Abraxas-181717?style=flat-square&logo=github)](https://github.com/Logic-Abraxas)
 [![Beihang](https://img.shields.io/badge/Beihang_University-Institute_of_Unmanned_Systems-005BAC?style=flat-square)](https://www.buaa.edu.cn/)
@@ -20,7 +20,7 @@ I am a Master's student at the **Institute of Unmanned Systems, Beihang Universi
 
 My research centers on **Embodied Intelligence (具身智能)** — focusing on **Vision-Language-Action (VLA) architectures, world models & visual foresight, large-scale model training, visuo-tactile predictive representations, and real-world reinforcement learning** so robots can reliably handle contact-rich, deformable, and long-horizon manipulation in unstructured environments.
 
-* **Research Focus**: Vision-Language-Action (VLA) · World Models & Visual Foresight · Model Training & Post-Training · Visuo-Tactile Predictive Coding · Real-World RL (`RECAP` / `RLinf`)
+* **Research Focus**: LLM + CoT-VLA · Visuo-Tactile Fusion VLA · World Models & Visual Foresight · Model Training & Post-Training · Real-World RL (`RECAP` / `RLinf`)
 * **Platforms**: Full-stack deployment across **AgiBot G1 (智元 G1 双臂人形)** and **UR7e + PGIA-140-80-W + Dual Fingertip Tactile Sensors (他山指尖触觉平台)**
 
 ---
@@ -55,10 +55,10 @@ Focused on **Real-World Reinforcement Learning (`RealRL / RECAP`)** and **Vision
 
 ### 2. Tashan Tech (他山科技) — Embodied AI & Visuo-Tactile VLA Algorithm Intern *(Current)*
 
-Working at the intersection of **foundation models, tactile perception, Vision-Language-Action (VLA), and world-model / predictive coding** on a **UR7e + DH-Robotics PGIA-140-80-W + Dual RealSense D435i + Dual Fingertip Tactile** robotic platform:
+Leading research and model development on **LLM + CoT-VLA + Visuo-Tactile Fusion VLA (`PriorSteer-Tac`)** on a **UR7e + DH-Robotics PGIA-140-80-W + Dual RealSense D435i + Dual Fingertip Tactile** robotic platform:
 
-* **Foundation-Model Low-Level Control & Tactile Ablation**: Explored foundation-model-driven direct robot control and model-collaborative manipulation with dual-view vision and fingertip tactile feedback. Completed a 25-trial 2×2 (*Demonstration × Tactile*) peg-in-hole ablation showing that tactile sensing drives **100%** completion (15/15) and combining demonstration with tactile feedback raises first-attempt insertion to **80%** while cutting retries by **85%**; further evaluated zero-shot deformable **takeaway-bag retrieval** on crowded racks.
-* **LLM-Integrated Visuo-Tactile VLA (`PriorSteer-Tac`)**: Focusing on coupling foundation-model visual-language reasoning (`Visual-CoT` & Harness orchestration) with contact-rich visuo-tactile VLA, predictive tactile-visual world modeling (`VT-Surprise`), and real-world RL post-training (`Contract-RECAP`) built on **RLinf OpenPI $\pi_{0.5}$** (see [Research Direction 3](#3-priorsteer-tac-llm-guided-visuo-tactile-vla--real-robot-rl)).
+* **Core Focus — LLM + CoT-VLA + Visuo-Tactile Fusion VLA (`PriorSteer-Tac`)**: Designing and training a contact-rich VLA framework built on **RLinf OpenPI ($\pi_{0.5}$)** that unifies **foundation-model Hybrid Visual-CoT reasoning & KV-Cache slot steering**, an **independent visuo-tactile fusion & predictive-coding branch (`VT-Surprise`)** for online empty-pinch/slip detection, and **LLM-Harness real-world RL post-training (`Contract-RECAP`)** (see [Research Direction 3](#3-priorsteer-tac-llm--cot-vla--visuo-tactile-fusion-vla-paper-d)).
+* **Prior Exploration — Foundation-Model Low-Level Control & Tactile Empirical Baselines**: Initially explored foundation-model direct robot control and dual-system model collaboration with fingertip tactile feedback; completed a 25-trial 2×2 (*Demonstration × Tactile*) peg-in-hole ablation (**100%** completion with tactile sensing, **80%** first-attempt insertion, **85%** fewer retries) and zero-shot deformable **takeaway-bag retrieval**, directly motivating and grounding the `PriorSteer-Tac` visuo-tactile VLA design.
 
 <table>
   <tr>
@@ -95,10 +95,10 @@ Working at the intersection of **foundation models, tactile perception, Vision-L
 * Combines a **shared visual VQ tokenizer** (jointly feeding image reconstruction and geometric depth auxiliary heads), **interleaved textual/visual Hybrid Chain-of-Thought**, a **versioned support graph** for evidence-based belief reuse and post-action revision, and a **continuous action expert**.
 * Designed unified multi-step planning, textual progress tracking, environment-state annotation, and binary visual-mode flagging (`grounding` vs. `foresight`) over manipulation trajectories.
 
-### 3. `PriorSteer-Tac`: LLM-Guided Visuo-Tactile VLA & Real-Robot RL (`Paper D`)
-> *Fusing foundation-model Visual-CoT reasoning, visuo-tactile predictive surprise, and real-world RL for contact-rich manipulation.*
+### 3. `PriorSteer-Tac`: LLM + CoT-VLA + Visuo-Tactile Fusion VLA (`Paper D`)
+> *Unifying foundation-model Hybrid Visual-CoT reasoning, visuo-tactile fusion & predictive surprise, and real-world RL for contact-rich manipulation.*
 
-* Couples a **frozen VLM / Hybrid Visual-CoT** slow reasoning path (with **KV-Cache slot steering** and strategic contract checking) with an **independent visuo-tactile predictive coding branch (`VT-Surprise`)** built on **RLinf OpenPI $\pi_{0.5}$** to detect empty pinches, unintended slip, and contact anomalies in real time.
+* Couples a **foundation-model / VLM Hybrid Visual-CoT** slow reasoning path (with **KV-Cache slot steering** and strategic contract checking) with an **independent visuo-tactile fusion & predictive-coding branch (`VT-Surprise`)** built on **RLinf OpenPI ($\pi_{0.5}$)** to detect empty pinches, unintended slip, and contact anomalies in real time.
 * Incorporates an **LLM-Harness real-robot RL post-training loop (`Contract-RECAP`)** combining offline MLLM milestone judging, AI-assisted HITL recovery distillation, and trust-region policy refinement for deformable and precision contact-rich tasks.
 
 ---
