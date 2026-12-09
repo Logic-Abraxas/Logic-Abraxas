@@ -3,7 +3,7 @@
 # Hi, I'm Jiheng Xu (徐基恒) · `Logic` 👋
 
 **M.S. Student in Unmanned Systems Science & Technology @ Beihang University**  
-*Embodied Intelligence · LLM + CoT-VLA · Visuo-Tactile Fusion VLA · World Models · Real-World RL*
+*VLA · CoT-VLA · WM-VLA · Visuo-Tactile Fusion VLA · World Models · Real-World RLEmbodied Intelligence · Agent-Harness-VLA*
 
 [![GitHub](https://img.shields.io/badge/GitHub-Logic--Abraxas-181717?style=flat-square&logo=github)](https://github.com/Logic-Abraxas)
 [![Beihang](https://img.shields.io/badge/Beihang_University-Institute_of_Unmanned_Systems-005BAC?style=flat-square)](https://www.buaa.edu.cn/)
