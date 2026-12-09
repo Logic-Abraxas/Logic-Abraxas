@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Jiheng Xu (徐基恒) · `Logic-Abraxas` 👋
+# Hi, I'm Jiheng Xu (徐基恒) · `Logic` 👋
 
 **M.S. Student in Unmanned Systems Science & Technology @ Beihang University**  
 *Embodied Intelligence · LLM + CoT-VLA · Visuo-Tactile Fusion VLA · World Models · Real-World RL*
