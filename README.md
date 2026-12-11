@@ -27,7 +27,7 @@ My research centers on **Embodied Intelligence (具身智能)** — focusing on 
 
 ## 🏢 Internship Experience / 实习经历
 
-### 1. JD.com Headquarters · JD Explore Academy (京东集团总部 · 探索研究院) — Embodied AI & Real-Robot RL Intern
+### 1. JD Headquarters · JD Explore Academy (京东集团总部 · 探索研究院) — Embodied AI & Real-Robot RL Intern
 
 Focused on **Real-World Reinforcement Learning (`RealRL / RECAP`)** and **Vision-Language-Action ($\pi_{0.5}$ / OpenPI PyTorch)** systems on the **AgiBot G1 (智元 G1)** dual-arm humanoid robot:
 
